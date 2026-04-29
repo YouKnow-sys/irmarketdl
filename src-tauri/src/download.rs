@@ -109,6 +109,7 @@ async fn save_download_info(output_dir: &Path, info: &DownloadInfo) -> Result<()
         .map_err(|error| format!("failed to save download info: {error}"))
 }
 
+#[allow(clippy::too_many_arguments)]
 async fn download_artifact(
     http: &reqwest::Client,
     app: &AppHandle,
@@ -154,6 +155,7 @@ async fn download_artifact(
     Err(last_error.unwrap_or_else(download_not_found_message))
 }
 
+#[allow(clippy::too_many_arguments)]
 async fn download_from_url(
     http: &reqwest::Client,
     app: &AppHandle,

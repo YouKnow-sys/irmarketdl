@@ -1,7 +1,44 @@
-# Tauri + React + Typescript
+# irmarketdl
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+A small Tauri app for searching Iranian Android markets and downloading APK files.
 
-## Recommended IDE Setup
+It uses `irmkclient` to work with Cafe Bazaar and Myket.
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+## Features
+
+- Search apps in Bazaar and Myket
+- View app details, screenshots, metadata, and permissions
+- Choose ABI and download APK files
+- Copy download links
+- English and Persian UI
+- Desktop first, with Android support coming later
+
+## Development
+
+Install dependencies:
+
+```bash
+bun install
+```
+
+Run the desktop app:
+
+```bash
+bun run tauri dev
+```
+
+Build frontend:
+
+```bash
+bun run build
+```
+
+Build desktop release:
+
+```bash
+bun run tauri build
+```
+
+## Android
+
+Android is planned but not supported at the moment
